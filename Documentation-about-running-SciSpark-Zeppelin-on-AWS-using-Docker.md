@@ -38,3 +38,10 @@ runcmd:
 - Skip the Configure Notification
 - Under Configure Tags give Key a name (maybe "name) and values as scispark-zeppelin-docker-instance-esip_workshop
 
+##Fire up instances
+- Under AutoScalling Groups, select the group just created
+- Under "Details" section in bottom click on "Edit" button
+- Set the Max and Desired to number of instances would like to fire up
+- Click on Instances on left side bar and wait for instances to start
+- Copy the Public IP and open in web browser
+
