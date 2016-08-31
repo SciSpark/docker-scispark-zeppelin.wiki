@@ -1,6 +1,6 @@
 ##Create Docker image
-- write dockerfile https://github.com/SciSpark/docker-scispark-zeppelin/blob/master/Dockerfile
-- write start-scispark.sh script https://github.com/SciSpark/docker-scispark-zeppelin/blob/master/start-scispark.sh
+- dockerfile https://github.com/SciSpark/docker-scispark-zeppelin/blob/master/Dockerfile
+- start-scispark.sh https://github.com/SciSpark/docker-scispark-zeppelin/blob/master/start-scispark.sh
 - push container into dockerhub https://hub.docker.com/r/mboustani/scispark_zeppelin_workshop_v5/
 
 ##Create AIM on AWS
