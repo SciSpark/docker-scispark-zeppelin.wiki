@@ -25,7 +25,6 @@ runcmd:
  - [ sh, -c, "docker pull mboustani/scispark_zeppelin_workshop_v5" ]
  - [ sh, -c, "docker run -d --name zeppelin --cap-add NET_ADMIN --cap-add mknod --cap-add SYS_ADMIN --device=/dev/fuse --security-opt apparmor:unconfined -it --privileged -p 80:8080 mboustani/scispark_zeppelin_workshop_v5" ]
 ```
-
 - Under configure security group, Select an existing security group and select esip_workshop
 - Review and click Create launch configuration
 
