@@ -22,4 +22,8 @@ runcmd:
 - Setup AutoScalling on AWS using Launch Configuration
  click on Create AutoScalling group button, choose existing Configure Launch just created in previous step, 
 set the name
-under subnet paste: subnet-6713b04d,subnet-cdf285f0,subnet-983580c0,subnet-b3d14cc5
+under subnet paste: subnet-6713b04d,subnet-cdf285f0,subnet-983580c0,subnet-b3d14cc5  ????
+Under Configure Scaling Policy, select Keep this group as its initial size
+Skip the Configure Notification
+Under Configure Tags put "Name" as Key scispark-zeppelin-docker-instance-esip_workshop as value
+
