@@ -16,7 +16,7 @@
 - choose instance type (depends on how powerful machine is needed)
 - give a name under Configure details page
 - click on Advanced Details, under User Data and copy paste the code below into box
-###user data
+
 ```
 runcmd:
  - [ sh, -c, "systemctl enable docker.service" ]
