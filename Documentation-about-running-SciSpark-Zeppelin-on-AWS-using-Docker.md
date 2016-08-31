@@ -17,15 +17,17 @@
 - give a name under Configure details page
 - click on Advanced Details, under User Data and copy paste the code below into box
 ###user data
-{code}
+```
 runcmd:
  - [ sh, -c, "systemctl enable docker.service" ]
  - [ sh, -c, "systemctl start docker-storage-setup.service --ignore-dependencies" ]
  - [ sh, -c, "systemctl start docker.service --ignore-dependencies" ]
  - [ sh, -c, "docker pull mboustani/scispark_zeppelin_workshop_v5" ]
  - [ sh, -c, "docker run -d --name zeppelin --cap-add NET_ADMIN --cap-add mknod --cap-add SYS_ADMIN --device=/dev/fuse --security-opt apparmor:unconfined -it --privileged -p 80:8080 mboustani/scispark_zeppelin_workshop_v5" ]
-{code}
-Under configure security group, Select an existing security group and select esip_workshop, review and click Create launch configuration
+```
+
+- Under configure security group, Select an existing security group and select esip_workshop
+- Review and click Create launch configuration
 
 
 ##Setup AutoScalling on AWS using Launch Configuration
