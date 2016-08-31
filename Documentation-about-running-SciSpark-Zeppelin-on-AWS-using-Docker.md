@@ -10,7 +10,7 @@
 Create Launch Configuration, select already create AIM under My AIMs on left sidebar, choose instance type, give a name under Configure details page, click on Advanced Details, under User Data:
 Under configure security group, Select an exicsting security group and select workshop_esip, review and click Create launch configuration
 
-#cloud-config
+
 runcmd:
  - [ sh, -c, "systemctl enable docker.service" ]
  - [ sh, -c, "systemctl start docker-storage-setup.service --ignore-dependencies" ]
