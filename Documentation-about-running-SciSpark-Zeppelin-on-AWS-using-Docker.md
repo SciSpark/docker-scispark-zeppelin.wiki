@@ -20,4 +20,6 @@ runcmd:
  - [ sh, -c, "docker run -d --name zeppelin --cap-add NET_ADMIN --cap-add mknod --cap-add SYS_ADMIN --device=/dev/fuse --security-opt apparmor:unconfined -it --privileged -p 80:8080 mboustani/scispark_zeppelin_workshop_v5" ]
 
 - Setup AutoScalling on AWS using Launch Configuration
- 
+ click on Create AutoScalling group button, choose existing Configure Launch just created in previous step, 
+set the name
+under subnet paste: subnet-6713b04d,subnet-cdf285f0,subnet-983580c0,subnet-b3d14cc5
