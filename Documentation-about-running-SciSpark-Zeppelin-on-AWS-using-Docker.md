@@ -6,7 +6,9 @@
 ##Create AIM on AWS
 
 ##Create Security group
-click on create security group, set the name as esip_workshop, under rules for both Inbound and Outbound select All traffic from dropdown and set the destination to anywhere.
+- click on Create security group
+- set the name as esip_workshop
+- under rules for both Inbound and Outbound select All traffic from dropdown and set the destination to anywhere
 
 ##Setup Launch Configuration on AWS using AIM
 Create Launch Configuration, select already create AIM under My AIMs on left sidebar, choose instance type, give a name under Configure details page, click on Advanced Details, under User Data:
