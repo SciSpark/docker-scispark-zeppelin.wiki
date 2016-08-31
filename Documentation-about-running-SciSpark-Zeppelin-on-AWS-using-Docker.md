@@ -1,15 +1,16 @@
-- Create Docker image
-- write dockerfile and start-scispark.sh script
-- push container into dockerhub
+##Create Docker image
+- write dockerfile https://github.com/SciSpark/docker-scispark-zeppelin/blob/master/Dockerfile
+- write start-scispark.sh script https://github.com/SciSpark/docker-scispark-zeppelin/blob/master/start-scispark.sh
+- push container into dockerhub https://hub.docker.com/r/mboustani/scispark_zeppelin_workshop_v5/
 
-- Create AIM on AWS
+##Create AIM on AWS
 
-- Create Secutiry group
-click on create secuity group, set the name as esip_workshop, under rulse for both Inbound and Outbound select All traffic from dropdown and set the destination to anywhere.
+- Create Security group
+click on create security group, set the name as esip_workshop, under rules for both Inbound and Outbound select All traffic from dropdown and set the destination to anywhere.
 
 - Setup Launch Configuration on AWS using AIM
 Create Launch Configuration, select already create AIM under My AIMs on left sidebar, choose instance type, give a name under Configure details page, click on Advanced Details, under User Data:
-Under configure security group, Select an exicsting security group and select esip_workshop, review and click Create launch configuration
+Under configure security group, Select an existing security group and select esip_workshop, review and click Create launch configuration
 
 
 runcmd:
