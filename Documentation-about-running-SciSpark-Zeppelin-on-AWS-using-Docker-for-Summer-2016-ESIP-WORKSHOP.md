@@ -3,7 +3,7 @@
 - start-scispark.sh https://github.com/SciSpark/docker-scispark-zeppelin/blob/master/start-scispark.sh
 - push container into dockerhub https://hub.docker.com/r/mboustani/scispark_zeppelin_workshop_v5/
 
-##Create AIM on AWS
+##Create AMI on AWS
 
 ##Create Security group
 - click on Create security group
